@@ -63,6 +63,34 @@
         "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili_No_Resolve.yaml"
       ],
       "behavior": "classical"
+    },
+    {
+      "name": "NBA",
+      "urls": [
+        "https://raw.githubusercontent.com/KevinChen222/rule-/refs/heads/main/NBA.list"
+      ],
+      "behavior": "classical"
+    },
+    {
+      "name": "KReject",
+      "urls": [
+        "https://raw.githubusercontent.com/KevinChen222/rule-/refs/heads/main/kreject.list"
+      ],
+      "behavior": "classical"
+    },
+    {
+      "name": "DirectKevin",
+      "urls": [
+        "https://raw.githubusercontent.com/KevinChen222/rule-/refs/heads/main/DirectKevin.list"
+      ],
+      "behavior": "classical"
+    },
+    {
+      "name": "ProxyLite",
+      "urls": [
+        "https://raw.githubusercontent.com/KevinChen222/rule-/refs/heads/main/ProxyLite.list"
+      ],
+      "behavior": "classical"
     }
   ]
 }
